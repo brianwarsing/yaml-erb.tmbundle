@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>name</key>
+	<string>YAML (ERB)</string>
+	<key>uuid</key>
+	<string>473243BE-85DC-4FE3-A8B1-6DF9C4295FEB</string>
+	<key>contactName</key>
+	<string>Brian Warsing</string>
+	<key>description</key>
+	<string>YAML syntax highlighting with embedded ERB support</string>
+</dict>
+</plist>
